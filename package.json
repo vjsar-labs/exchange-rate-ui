@@ -1,5 +1,6 @@
 {
   "name": "exchange-rate-ui",
+  "homepage": "https://vjsar-labs.github.io/exchange-rate-ui",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -7,7 +8,9 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d dist"
   },
   "dependencies": {
     "@ant-design/icons": "^6.1.0",
@@ -17,11 +20,13 @@
     "@mui/material": "^7.3.7",
     "@mui/x-date-pickers": "^8.25.0",
     "antd": "^6.2.0",
+    "axios": "^1.13.3",
     "dayjs": "^1.11.19",
     "file-saver": "^2.0.5",
     "gh-pages": "^6.3.0",
     "material-react-table": "^3.2.1",
     "react": "^19.2.0",
+    "react-country-flag": "^3.1.0",
     "react-dom": "^19.2.0",
     "xlsx": "^0.18.5"
   },
